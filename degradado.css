@@ -1,0 +1,21 @@
+.tb 
+{
+	background: -webkit-radial-gradient(top, #423870 0% #fff 100%);
+	border: 2px solid black;
+	padding: 15px;
+	text-align: center;
+	margin: 20px 5px;
+	width: 600px;
+	-webkit-transition: widht 2s, color 2s -webkit-transform 4s;
+}
+.tb:hover 
+{
+	-webkit-transform: rotate(360deg);
+	width: 300px;
+	color: white;
+}
+#texto 
+{
+	font: bold 30px cambria;
+	width: 100%;
+}

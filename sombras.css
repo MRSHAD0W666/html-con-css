@@ -1,0 +1,23 @@
+.tb 
+{
+	background-color: skyblue;
+	border: 2px solid black;
+	padding: 15px;
+	text-align: center;
+	margin: 20px 5px;
+	width: 600px;
+	-webkit-border-radius: 10px 20px 10px 20px;
+	-webkit-box-shadow: 8px 8px 10px 0px #000;
+}
+#texto 
+{
+	text-shadow: 5px 5px 10px #423870;
+	font: bold 30px cambria;
+	width: 100%;
+}
+#texto2
+{
+	font: bold 40px cambria;
+	width: 100%;
+	text-shadow: 5px 5px 10px #f00;
+}
